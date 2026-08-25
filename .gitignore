@@ -1,0 +1,29 @@
+# Logs e estado local
+*.log
+Logs/
+Config/LastUsedSettings.json
+license.key
+BrasszBoost-dist.zip
+dist/
+src/app.ico
+
+# Emissor: NUNCA distribuir
+Tools/private.xml
+Tools/issued.json
+Tools/*.secret
+Tools/supabase.secret.json
+Modules/supabase.secret.json
+
+# Temp do Win11Debloat
+Win11Debloat/
+
+# Temp do Win11Debloat
+Win11Debloat/
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.user

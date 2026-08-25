@@ -1,0 +1,18 @@
+Brassz Boost — cores oficiais
+=============================
+Fundo        #050505
+Primaria     #C8FF00
+Secundaria   #F2F2F0
+Superficie   #111410
+Cinza        #858784
+
+Paleta completa
+---------------
+#050505  preto profundo     fundo principal
+#111410  preto grafite      sombras / internos
+#C8FF00  verde neon limao   BOOST, infinito, detalhes
+#E0FF19  verde neon claro   brilhos
+#8DAF00  verde oliva neon   profundidade do verde
+#F2F2F0  branco gelo        BRASSZ e textos claros
+#C5C6C3  prata              metalico
+#858784  cinza metalico     sombras das letras prateadas
